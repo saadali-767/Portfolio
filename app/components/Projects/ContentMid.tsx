@@ -91,7 +91,7 @@ const projectsData: Project[] = [
 
 const ProjectBadge = ({ project }: { project: Project }) => {
   return (
-    <div className="bg-white rounded-lg overflow-hidden transition-all duration-300 flex flex-col md:flex-row w-full max-w-6xl border border-gray-200 hover:scale-105 h- md:h-75" style={{ boxShadow: '8px 8px 0px rgba(0, 0, 0, 0.9)' }}>
+    <div className="bg-white dark:bg-neutral-900 rounded-lg overflow-hidden transition-all duration-300 flex flex-col md:flex-row w-full max-w-6xl border border-gray-200 dark:border-neutral-700 hover:scale-105 h- md:h-75 shadow-[8px_8px_0px_rgba(0,0,0,0.9)] dark:shadow-[8px_8px_0px_rgba(255,255,255,0.25)]">
       <div className="w-full md:w-2/5 h-48 md:h-full flex-shrink-0">
         <img 
           src={project.imagePath} 
@@ -109,11 +109,11 @@ const ProjectBadge = ({ project }: { project: Project }) => {
             </span>
           </div>
           
-          <h3 className="text-xl sm:text-2xl font-bold text-black mb-2 sm:mb-3 break-words">
+          <h3 className="text-xl sm:text-2xl font-bold text-black dark:text-white mb-2 sm:mb-3 break-words">
             {project.heading}
           </h3>
-          
-          <p className="text-gray-700 text-xs sm:text-sm leading-relaxed break-words">
+
+          <p className="text-gray-700 dark:text-gray-300 text-xs sm:text-sm leading-relaxed break-words">
             {project.description}
           </p>
         </div>
@@ -134,12 +134,12 @@ const ProjectBadge = ({ project }: { project: Project }) => {
 // Main Component
 export default function ContentMid() {
   return (
-    <div className="min-h-screen w-full bg-white px-3 py-4 sm:px-6 sm:py-6 overflow-hidden">
+    <div className="min-h-screen w-full px-3 py-4 sm:px-6 sm:py-6 overflow-hidden">
       <div className="max-w-5xl mx-auto w-full">
-        <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-black mb-3 sm:mb-4 text-center break-words">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-black dark:text-white mb-3 sm:mb-4 text-center break-words">
           Featured Projects
         </h1>
-        <p className="text-gray-700 text-center mb-8 sm:mb-12 max-w-2xl mx-auto text-sm sm:text-base px-2 break-words">
+        <p className="text-gray-700 dark:text-gray-300 text-center mb-8 sm:mb-12 max-w-2xl mx-auto text-sm sm:text-base px-2 break-words">
           Explore our collection of innovative projects built with modern technologies
         </p>
         

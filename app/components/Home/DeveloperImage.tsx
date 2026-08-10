@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function DeveloperImage() {
   return (
-    <div className="container mx-auto px-10 py-10">
+    <div className="container mx-auto px-10 py-0">
       <Image 
         src="/images/developer3.jpg" 
         alt="Developer" 

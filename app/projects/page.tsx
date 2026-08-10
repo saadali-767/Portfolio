@@ -1,12 +1,17 @@
-import ContentUp  from "../components/Projects/ContentUp";
-import ContentMid from "../components/Projects/ContentMid";
+import ProjectsHero from "../components/Projects/ProjectsHero";
+import FeaturedGrid from "../components/Projects/FeaturedGrid";
+import ProjectScroller from "../components/Projects/ProjectScroller";
+import Footer from "../footer";
+
 export default function Page() {
-    return(
-        <>
-            <div className="mb-10">
-                <ContentUp />
-                <ContentMid />
-            </div>
-        </>
-    );
+  return (
+    <>
+      <main className="pb-8">
+        <ProjectsHero />
+        <FeaturedGrid />
+        <ProjectScroller />
+      </main>
+      <Footer />
+    </>
+  );
 }
